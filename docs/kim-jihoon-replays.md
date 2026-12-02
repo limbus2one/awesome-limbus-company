@@ -6,6 +6,8 @@
 
 2026 年 12 月 2 日核对了 [Project Moon 官方直播播放列表](https://www.youtube.com/playlist?list=UULVpqyr6h4RCXCEswHlkSjykA)上公开的 42 个回放，合计 79 小时 5 分 26 秒。同一场直播断线重开可能有多个视频，表内按回放分别列出。其他频道、未公开或已撤下的直播不在这份清单内。发言人仍需按原声辨认。
 
+音乐会、WePlay 主舞台访谈和开发者大会问答见[现场活动与访谈](kim-jihoon-livestreams.md#现场活动与访谈)。
+
 **怎么读韩文。** 39 个回放列有韩语自动字幕，另外 3 个未列字幕。打开有字幕的回放，在视频说明中选“显示转写文稿”，可以逐行阅读、点击跳转。机器识别可能听错人名、游戏术语或其他语言。[YouTube 转写文稿说明](https://support.google.com/youtube/answer/15930243?hl=zh-Hans)
 
 **怎么读中文。** 本次检查没有看到单独提供的中文字幕轨。若播放器的字幕设置提供“自动翻译”，可选择中文跟看。自动翻译没有经过人工校对。[YouTube 字幕设置说明](https://support.google.com/youtube/answer/100078?co=GENIE.Platform%3DAndroid&hl=zh-Hans)
