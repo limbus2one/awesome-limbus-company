@@ -1,0 +1,50 @@
+name: 提交整场稿或纠错
+description: 补充金智勋直播的整场韩语稿、韩中对照稿，或注明片段的更正。
+body:
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 稿件类型
+      options:
+        - 整场韩语稿，待中译
+        - 整场韩中对照稿
+        - 部分发言或纠错
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 直播日期
+      description: 按韩国当地日期填写。
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: recording
+    attributes:
+      label: 原直播回放
+      description: 若同一场有多段回放，请依次列出。其他平台的原始直播也可以提交。
+    validations:
+      required: true
+  - type: input
+    id: timestamp
+    attributes:
+      label: 稿件覆盖的时段
+      description: 请注明起止时间和已知缺段。只有摘录时，请标出发言所在的分秒。
+      placeholder: "00:00:00 至 01:13:45"
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: 原稿、双语稿或更正内容
+      description: 可附允许公开的 SRT、VTT、TXT 文件或来源链接。只交韩文即可，若有中文请按时间对应。纠错请标明原句和改动。
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 来源和使用说明
+      description: 请注明原声听录、平台自动字幕或译者姓名。提交整场稿时请写明可公开收录和翻译的依据，未获准公开的内容请勿上传。
+    validations:
+      required: true
