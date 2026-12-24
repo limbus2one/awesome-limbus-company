@@ -28,8 +28,8 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 
 | 项目 | 最近更新 | Confirm | 简介 |
 | --- | --- | --- | --- |
-| [AhabAssistantLimbusCompany](https://github.com/KIYI671/AhabAssistantLimbusCompany) | 今天 | 🟢 | 比较活跃 |
-| [LixAssistantLimbusCompany](https://github.com/HSLix/LixAssistantLimbusCompany) | 今天 | 🟢 | 过去用过，后来断更换了。还在更新 |
+| [AhabAssistantLimbusCompany](https://github.com/KIYI671/AhabAssistantLimbusCompany) | 1 天前 | 🟢 | 比较活跃 |
+| [LixAssistantLimbusCompany](https://github.com/HSLix/LixAssistantLimbusCompany) | 1 天前 | 🟢 | 过去用过，后来断更换了。还在更新 |
 | [Charge Grinder](https://github.com/Walpth/Charge-Grinder) | 3 周前 | 🟢 | 支持win，linux |
 | [千星的夏夜](https://docs.qq.com/doc/DSHRjbW9qWEJDdHJZ) | — | 🟢 | 很快 |
 | [Limbonia](https://discord.com/channels/1211833402337271828/1291619274716348517) | — | 🟢 | 额外支持一些作弊功能 |
@@ -43,7 +43,7 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | --- | --- | --- | --- |
 | [LocalizeLimbusCompany](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany) | 4 个月前 | 🟢 | 零协会汉化 |
 | [LimbusCompany-iOS-Localization](https://github.com/ghcruise/LimbusCompany-IOS-Localization) | 2 周前 | — | iOS 端汉化 |
-| [LocalizeLimbusCompanyForAndroid](https://github.com/pzwboy/LocalizeLimbusCompanyForAndroid) | 5 天前 | — | 安卓端汉化 |
+| [LocalizeLimbusCompanyForAndroid](https://github.com/pzwboy/LocalizeLimbusCompanyForAndroid) | 今天 | — | 安卓端汉化 |
 | [LimbusLocalizationManager](https://github.com/kimght/LimbusLocalizationManager) | 1 个月前 | 🟢 | 多语言本地化管理器。 |
 | [Limbus Localization UI](https://github.com/x1bViolet/Limbus-Localization-UI) | 2 个月前 | — | 游戏本地化编辑器 |
 | [LimbusDialogueBoxes_EN](https://github.com/NotherWael/LimbusDialogueBoxes_EN) | 6 个月前 | 🟢 | 气泡文本模组 |
@@ -55,19 +55,19 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [LLC_MOD_Toolbox](https://github.com/LocalizeLimbusCompany/LLC_MOD_Toolbox) | 1 个月前 | 🟢 | 零协会mod工具箱。 |
 | [LLC BABEL](https://github.com/LocalizeLimbusCompany/LLC_BABEL) | 5 个月前 | 🟢 | 零协会优化网络连接工具 |
 | [LCTA](https://github.com/HZBHZB1234/LCTA-Limbus-company-transfer-auto) | 1 周前 | 🟢 | 功能很多的工具集，包括作弊功能 |
-| [FaustLauncher](https://github.com/f0lkskill/FaustLauncher) | 1 天前 | 🟢 | 浮士德启动器 |
+| [FaustLauncher](https://github.com/f0lkskill/FaustLauncher) | 今天 | 🟢 | 浮士德启动器 |
 
 ## limbus风格
 
 | 项目 | 最近更新 | Confirm | 简介 |
 | --- | --- | --- | --- |
 | [LimbusEGOGiftYoloModel](https://github.com/limbus2one/LimbusEGOGiftYoloModel) | 4 个月前 | 🟢 | 生成ego gift 图；识别饰品的yolo模型 |
-| [Limbus ID Creator](https://github.com/ggbb0711/limbus-id-creator) | 3 天前 | 🟢 | 创建人格卡片，技能图等 |
+| [Limbus ID Creator](https://github.com/ggbb0711/limbus-id-creator) | 4 天前 | 🟢 | 创建人格卡片，技能图等 |
 | [Limbus-Like Lyric Simulator](https://github.com/TempuraYMY0728/Limbus-Like-Lyric-Simulator) | 4 个月前 | 🟢 | limbus歌词演出 |
 | [Limbus Company Cursors](https://github.com/PlanetaryGear3/Limbus-Cursors) | 1 周前 | 🟢 | limbus主题的 Windows 鼠标指针包 |
 | [PM World](https://github.com/Sliperr34/PM_World) | 7 个月前 | 🟢 | 为 Cataclysm: Dark Days Ahead 加入异想体 |
 | [LC Team Builder](https://lcteambuilder.github.io/) | 1 年前 | 🟢 | 编队，可以参考代码 |
-| [Limbus Company Tools](https://github.com/eldritchtools/limbus) | 6 天前 | 🟢 | limbus 攻略站。但实用性不高，如果想要搞些limbus风格的东西，可以参考代码 |
+| [Limbus Company Tools](https://github.com/eldritchtools/limbus) | 1 天前 | 🟢 | limbus 攻略站。但实用性不高，如果想要搞些limbus风格的东西，可以参考代码 |
 
 ## 资源整理
 
@@ -75,7 +75,7 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | --- | --- | --- | --- |
 | [Limbus Company - Organized Assets](https://drive.google.com/drive/folders/1Nk9WWMxEcovs5Ewku5ICT1PbfByNcV_z) | — | 🟢**goat** | 解包素材 |
 | [吞拿鱼饼](https://space.bilibili.com/21721678) | | 🟢 | 人格台词 |
-| [eldritchtools/limbus](https://github.com/eldritchtools/limbus) | 6 天前 | 🟢 | Limbus Company Tools 的开源网站项目。 |
+| [eldritchtools/limbus](https://github.com/eldritchtools/limbus) | 1 天前 | 🟢 | Limbus Company Tools 的开源网站项目。 |
 
 ## 逆向和模组
 
@@ -209,12 +209,12 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [Localize Limbus Company 文档站](https://zeroasso.top/) | — | — | 安装、更新、常见问题、社区与配套工具文档。 |
 | [LimbusCompanySpanishTranslationTeam](https://github.com/Dreams-Office/LimbusCompanySpanishTranslationTeam) | 2 个月前 | — | Limbus Company 西班牙语社区翻译。 |
 | [LimbusCompanyTH](https://github.com/Limbus-Company-Thai-Translation/LimbusCompanyTH) | 1 年前 | — | 泰语社区翻译。 |
-| [LocalizeLimbusTH](https://github.com/stlinx/LocalizeLimbusTH) | 3 天前 | — | 泰语本地化安装/文件项目。（观察项：与 Thai Translation Team 的关系需去重。） |
+| [LocalizeLimbusTH](https://github.com/stlinx/LocalizeLimbusTH) | 今天 | — | 泰语本地化安装/文件项目。（观察项：与 Thai Translation Team 的关系需去重。） |
 | [limbuscompanyturkishtranslation](https://github.com/Nephren01/limbuscompanyturkishtranslation) | 1 年前 | — | 土耳其语社区翻译。（需标注：覆盖稀缺语言，需抽样核验。） |
-| [LimbusCompanyBusFR](https://github.com/Eden-Office/LimbusCompanyBusFR) | 3 天前 | — | 法语社区翻译。（需标注：多语种导航价值。） |
+| [LimbusCompanyBusFR](https://github.com/Eden-Office/LimbusCompanyBusFR) | 4 天前 | — | 法语社区翻译。（需标注：多语种导航价值。） |
 | [LimbusCompanyBusRUS](https://github.com/Crescent-Corporation/LimbusCompanyBusRUS) | 1 年前 | — | 俄语社区翻译。（需标注：需说明人译/机翻差异。） |
 | [DivineCompany_RussianTranslationDepartment](https://github.com/Divine-Company/DivineCompany_RussianTranslationDepartment) | 2 个月前 | — | 俄语本地化项目。（观察项：与其他俄语项目重叠，建议做对比表。） |
-| [LimbusCompanyRuMTL](https://github.com/x1bViolet/LimbusCompanyRuMTL) | 3 天前 | — | 俄语机器翻译版本。（需标注：必须显著标注 MTL，不与人工本地化同级。） |
+| [LimbusCompanyRuMTL](https://github.com/x1bViolet/LimbusCompanyRuMTL) | 1 天前 | — | 俄语机器翻译版本。（需标注：必须显著标注 MTL，不与人工本地化同级。） |
 | [CLT-District Limbus Brasil](https://github.com/Eike-Felipe/CLT-District_Limbus-Brasil) | 1 个月前 | — | 巴西葡萄牙语社区翻译。（需标注：覆盖巴西社区。） |
 | [MAD](https://github.com/LimbusTraditionalMandarin/MAD) | 1 年前 | — | 繁体中文本地化与相关工具/档案入口。 |
 | [LZCR Limbus Zh-TW Converter](https://github.com/sipdetect/LZCR-Limbus-Zh-TW-Converter) | 2 个月前 | — | 简繁/繁中本地化转换工具。（需标注：确认与 MAD/LLC 的兼容关系。） |
@@ -224,23 +224,23 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [LimbusCompanyTempLoc](https://github.com/Cynanchum0109/LimbusCompanyTempLoc) | 3 个月前 | — | 临时或实验性中文本地化。（观察项：与成熟 LLC 项目可能重复。） |
 | [rainbus-toolbox](https://github.com/EnderDremurr/rainbus-toolbox) | 1 个月前 | — | 本地化与 Limbus 文件相关工具集合。 |
 | [google-translate-limbus](https://github.com/MonoScyron/google-translate-limbus) | 1 年前 | — | 使用 Google Translate 生成/辅助 Limbus 翻译。（需标注：仅放实验/工具区，不与人工汉化同级。） |
-| [LCB-translation-randomizer](https://github.com/jinglejingle3344/LCB-translation-randomizer) | 2 周前 | — | 随机化/改写本地化文本的娱乐性项目。（需标注：放粉丝工具而非本地化主入口。） |
+| [LCB-translation-randomizer](https://github.com/jinglejingle3344/LCB-translation-randomizer) | 3 周前 | — | 随机化/改写本地化文本的娱乐性项目。（需标注：放粉丝工具而非本地化主入口。） |
 | [LLC Chinese Font Asset](https://github.com/LocalizeLimbusCompany/LLC_ChineseFontAsset) | 1 年前 | — | 早期中文字体资产。（需标注：仅开发历史/兼容参考。） |
 | [LLC_GAME_V1.1.0_Raw](https://github.com/LocalizeLimbusCompany/LLC_GAME_V1.1.0_Raw) | 3 年前 | — | 旧版本游戏本地化原始数据快照。（需标注：放历史数据区，不面向普通用户。） |
-| [LCB-ID-TLs](https://github.com/NotherWael/LCB-ID-TLs) | 1 天前 | — | Identity 文本翻译资料。（需标注：与 DialogueBoxes_EN 区分用途后收录。） |
+| [LCB-ID-TLs](https://github.com/NotherWael/LCB-ID-TLs) | 2 天前 | — | Identity 文本翻译资料。（需标注：与 DialogueBoxes_EN 区分用途后收录。） |
 | [limbusZhCN](https://github.com/BBBEANNN/limbusZhCN) | 2 个月前 | — | 另一套中文本地化/文本资源。（观察项：与 LLC 重叠，需证明独特性。） |
 | [Limbus-Company-Sapinking](https://github.com/Gatos23/Limbus-Company-Sapinking) | 1 年前 | — | 社区翻译/文本改写项目。（观察项：定位和语言质量待核。） |
 | [Traducciones-Sapinking](https://github.com/AkkoTheFixer/Traducciones-Sapinking) | 9 个月前 | — | 相关翻译项目。（观察项：与同类项目去重。） |
 | [LimbusLocalizeRU](https://github.com/KJHater/LimbusLocalizeRU) | 2 年前 | — | 俄语本地化。（观察项：俄语项目众多，先做完整度/活跃度对比。） |
-| [Limbus-RU-Full](https://github.com/Slavuck/Limbus-RU-Full) | 5 天前 | — | 俄语完整翻译候选。（观察项：名称宣称 Full，但需抽样和版本核验。） |
+| [Limbus-RU-Full](https://github.com/Slavuck/Limbus-RU-Full) | 6 天前 | — | 俄语完整翻译候选。（观察项：名称宣称 Full，但需抽样和版本核验。） |
 | [LimbusCompanyTransferTool](https://github.com/LocalizeLimbusCompany/LimbusCompanyTransferTool) | 9 个月前 | — | 本地化文件转移/兼容工具。（需标注：与 LCTA 的上游/替代关系需说明。） |
 | [ParatranzUploader](https://github.com/user-unknown-0711/ParatranzUploader) | 1 个月前 | — | 向 Paratranz 上传/同步翻译的工具。（需标注：面向翻译协作开发者。） |
 | [AutoLLC](https://github.com/notxart/AutoLLC) | 1 年前 | — | 自动安装或同步 LLC 翻译。（观察项：与官方配套工具重叠，需确定是否仍有必要。） |
 | [limbusTranTools](https://github.com/Wudenminn/limbusTranTools) | 5 个月前 | — | Limbus 文本处理与翻译工具。（需标注：开发者工具候选。） |
 | [LimbusDubHub](https://github.com/xiaowumin-mark/LimbusDubHub) | 5 个月前 | — | Limbus 配音/语音替换或整理工具。（需标注：执行/音频替换型工具，需安全和版权说明。） |
 | [storyline-template](https://github.com/LimbusTraditionalMandarin/storyline-template) | 1 年前 | — | 繁中剧情翻译的模板/协作结构。（需标注：放开发者/贡献指南区。） |
-| [Limbus-Localization-Files](https://github.com/x1bViolet/Limbus-Localization-Files) | 6 天前 | — | 本地化文件集合。（需标注：与 UI/Manager 配套。） |
-| [AutoLocalization](https://github.com/Cynanchum0109/AutoLocalization) | 3 周前 | — | 自动化本地化实验。（观察项：与成熟工具重叠，先观察。） |
+| [Limbus-Localization-Files](https://github.com/x1bViolet/Limbus-Localization-Files) | 今天 | — | 本地化文件集合。（需标注：与 UI/Manager 配套。） |
+| [AutoLocalization](https://github.com/Cynanchum0109/AutoLocalization) | 4 周前 | — | 自动化本地化实验。（观察项：与成熟工具重叠，先观察。） |
 | [BusTranslate_Launcher](https://github.com/BusTranslate/BusTranslate_Launcher) | 不可访问 | — | 本地化安装/更新启动器。（观察项：核验仓库归属、二进制发布与维护状态。） |
 
 ### 逆向、私服与Mod
@@ -250,7 +250,7 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [LetheLauncher](https://github.com/LEAGUE-OF-NINE/LetheLauncher) | 1 个月前 | — | 连接/管理 Lethe 私服环境的客户端启动器。 |
 | [BasePlugin](https://github.com/LEAGUE-OF-NINE/BasePlugin) | 1 年前 | — | Limbus Mod/私服插件的基础模板或公共依赖。 |
 | [ModularLimbis](https://github.com/LEAGUE-OF-NINE/ModularLimbis) | 1 周前 | — | Limbus Mod 的模块化框架/组件。 |
-| [motions](https://github.com/LEAGUE-OF-NINE/motions) | 1 周前 | — | Limbus 动作/动画相关的 Mod 或资源。（需标注：核验具体目标和数据来源。） |
+| [motions](https://github.com/LEAGUE-OF-NINE/motions) | 1 天前 | — | Limbus 动作/动画相关的 Mod 或资源。（需标注：核验具体目标和数据来源。） |
 | [FurinaLC](https://github.com/LEAGUE-OF-NINE/FurinaLC) | 4 个月前 | — | 早期 limbus-server README 指向的替代私服实现。（需标注：说明与 OpenLethe 的时代和替代关系。） |
 | [carra2bundle](https://github.com/skyrookcruiser/carra2bundle) | 2 年前 | — | 将角色/素材处理为游戏 bundle 的开发工具。（需标注：适合 Mod 开发区。） |
 | [LimbusCompany_Mod_Assets](https://github.com/Kritzkingvoid/LimbusCompany_Mod_Assets) | 1 年前 | — | 为 Limbus Mod 制作提供素材/模板。（需标注：开发资源，需版权和来源说明。） |
@@ -266,13 +266,13 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [limbus-assets](https://github.com/eldritchtools/limbus-assets) | 不可访问 | — | 为 Limbus 工具站提供图片与数据资产。 |
 | [limbus-image](https://github.com/FireIsGood/limbus-image) | 2 年前 | — | Limbus 图像/素材集合。 |
 | [LimbusStaticData](https://github.com/flaglow/LimbusStaticData) | 1 年前 | — | 导出的静态游戏数据。（需标注：无许可证且已过期，只作历史快照。） |
-| [limbus_data](https://github.com/monthofjune/limbus_data) | 4 个月前 | — | Limbus 数据文件集合。（需标注：候选数据源，需检查更新方法。） |
+| [limbus_data](https://github.com/monthofjune/limbus_data) | 5 个月前 | — | Limbus 数据文件集合。（需标注：候选数据源，需检查更新方法。） |
 | [Limbus-Company-Datascraper](https://github.com/Goatto/Limbus-Company-Datascraper) | 8 个月前 | — | 抓取/转换 Limbus Company 数据供工具使用。（需标注：核验抓取来源、速率和数据协议。） |
 | [Limbus Company Work Dataset](https://github.com/Rcrwrate/Limbus-Company-Work-Dataset) | 3 年前 | — | 与 Limbus 图像/识别或工作流相关的数据集。（需标注：历史研究/模型训练参考，检查标注和许可。） |
 | [Limbus Company File Mapper](https://github.com/IZH318/Limbus-Company-File-Mapper) | 1 年前 | — | 映射/索引游戏文件。（观察项：仓库很小，确认是否完整可用。） |
 | [Limbus Company Random Extractor](https://github.com/wkdtjdwns/Limbus_Company_Random_Extractor) | 5 个月前 | — | 从游戏/资源中提取随机或特定内容。（需标注：发现同体积副本，需确认原创仓库。） |
 | [Limbus Company Battle Dialog Bubble](https://github.com/Ling-sing/Limbus_Company_Battle_Dialog_Bubble) | 6 个月前 | — | 战斗对话气泡或台词展示资源。（需标注：可放语音/文本资源区。） |
-| [limbus-news-archive source](https://github.com/ItsMalikx/limbus-news-archive) | 6 天前 | — | 官方公告归档的源码和索引逻辑。 |
+| [limbus-news-archive source](https://github.com/ItsMalikx/limbus-news-archive) | 1 周前 | — | 官方公告归档的源码和索引逻辑。 |
 
 ### 规划器、计算器与小工具
 
@@ -296,7 +296,7 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [LC_CombatSim](https://github.com/TheCondor07/LC_CombatSim) | 1 年前 | — | 模拟 Limbus 战斗流程或技能。（需标注：机制分析有潜力，验证测试覆盖。） |
 | [LimbusSimulation](https://github.com/Ts-Final/LimbusSimulation) | 2 年前 | — | 较完整的 Limbus 战斗模拟实验。 |
 | [limbus-analyzer](https://github.com/RohanHaugen/limbus-analyzer) | 1 年前 | — | 分析战斗、队伍或 Identity 数据。（需标注：查看 README/测试后决定优先级。） |
-| [WinRate](https://github.com/RunningOffCaffeine/WinRate) | 10 个月前 | — | 计算或显示 Limbus 战斗胜率。（需标注：先核验是否注入或只离线计算。） |
+| [WinRate](https://github.com/RunningOffCaffeine/WinRate) | 11 个月前 | — | 计算或显示 Limbus 战斗胜率。（需标注：先核验是否注入或只离线计算。） |
 | [Limbus Account Tracker](https://github.com/RitoKito/Limbus-Account-Tracker) | 1 年前 | — | 手动或本地追踪账号持有 Identity、E.G.O 与资源。（需标注：只有不收集密码/Token 时才推荐。） |
 | [ze-stash](https://ze-stash.com/) | — | — | 手动记录 Identity/E.G.O 收藏并分享 roster。（需标注：验证站点隐私政策。） |
 | [EnkephalinTimer](https://github.com/Llamaware/EnkephalinTimer) | 2 年前 | — | Enkephalin 恢复计时。（需标注：机制稳定时仍可用，放轻量工具区。） |
@@ -330,7 +330,7 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [Civ6 Limbus Company Dante](https://github.com/10ng1000/civ6-limbus-company-dante) | 3 年前 | — | 把 Dante/Limbus 元素加入 Civilization VI。（需标注：丰富粉丝创造类别。） |
 | [The Limbus Company Face Pack](https://github.com/Skibichi/The-Limbus-Company-Face-Pack) | 1 年前 | — | Limbus 角色头像/Face Pack。（需标注：小型完成项目。） |
 | [limbus-company-novel](https://github.com/sI1vre/limbus-company-novel) | 1 年前 | — | Limbus Company 同人小说/文本项目。（需标注：设粉丝文学小节，要求内容分级和原创说明。） |
-| [Limbus Nikaidou Hiro Mod](https://github.com/LiHua5487/Limbus-NikaidouHiro-Mod) | 5 天前 | — | 自定义角色/身份 Mod。（需标注：放高风险 Mod 区，不给不明二进制直链。） |
+| [Limbus Nikaidou Hiro Mod](https://github.com/LiHua5487/Limbus-NikaidouHiro-Mod) | 6 天前 | — | 自定义角色/身份 Mod。（需标注：放高风险 Mod 区，不给不明二进制直链。） |
 | [SanchoLanceMod](https://github.com/ldysena/SanchoLanceMod) | 1 周前 | — | Sancho/Lance 主题自定义 Mod。（需标注：核验安装与兼容。） |
 
 ### 逆向专题：入口与社区
@@ -341,7 +341,7 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [Nexus Mods — Limbus Company](https://www.nexusmods.com/limbuscompany/mods/categories) | — | — | 公开索引皮肤、语音、画面与其他 Mod；截至核验时为 129 个 Mod、534 个文件。 |
 | [GameBanana — Limbus Company](https://gamebanana.com/games/19546) | — | — | 较小型的 Limbus Company Mod、皮肤与资源分享页面。 |
 | [Lethe Documentation](https://docs.lethelc.site/) | — | — | 覆盖安装、添加 Mod、静态数据导出、自定义人格/技能/被动/战斗/资产/本地化及高级 BepInEx 扩展。 |
-| [awesome-privateserver](https://github.com/fishiatee/awesome-privateserver) | 5 天前 | — | 跨游戏私服项目列表；当前把 OpenLethe 作为 Limbus Company 活跃私服项目列出。 |
+| [awesome-privateserver](https://github.com/fishiatee/awesome-privateserver) | 6 天前 | — | 跨游戏私服项目列表；当前把 OpenLethe 作为 Limbus Company 活跃私服项目列出。 |
 
 ### 逆向专题：私服谱系
 
@@ -403,11 +403,11 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 
 | 项目 | 最近更新 | Confirm | 简介 |
 | --- | --- | --- | --- |
-| [BepInEx 6 IL2CPP](https://github.com/BepInEx/BepInEx) | 5 天前 | — | Lethe、声音 Mod、战斗插件和大量 C# Mod 的底层加载器。 |
+| [BepInEx 6 IL2CPP](https://github.com/BepInEx/BepInEx) | 6 天前 | — | Lethe、声音 Mod、战斗插件和大量 C# Mod 的底层加载器。 |
 | [HarmonyX](https://github.com/BepInEx/HarmonyX) | 5 个月前 | — | 多数 BepInEx Limbus 插件用于前后置 Patch、转译器和运行时行为替换。（需标注：放入依赖表，不应作为 Limbus 项目计数。） |
 | [Il2CppInterop](https://github.com/BepInEx/Il2CppInterop) | 2 周前 | — | 为 C# 插件生成和调用 IL2CPP 互操作程序集；Lethe/Motions/Multi-tool 均依赖此类能力。 |
-| [Cpp2IL](https://github.com/SamboyCoding/Cpp2IL) | 3 天前 | — | 分析 GameAssembly 与 metadata，生成可供互操作/反编译使用的信息。 |
-| [AssetRipper](https://github.com/AssetRipper/AssetRipper) | 今天 | — | 提取 Unity AssetBundle、场景、材质和 Shader 结构；ImmersivePlagiarism 工作流明确依赖。 |
+| [Cpp2IL](https://github.com/SamboyCoding/Cpp2IL) | 4 天前 | — | 分析 GameAssembly 与 metadata，生成可供互操作/反编译使用的信息。 |
+| [AssetRipper](https://github.com/AssetRipper/AssetRipper) | 1 天前 | — | 提取 Unity AssetBundle、场景、材质和 Shader 结构；ImmersivePlagiarism 工作流明确依赖。 |
 | [UABEA / UABE Avalonia](https://github.com/nesrak1/UABEA) | 7 个月前 | — | 用于查看和编辑 Bundle/TextAsset；旧视觉 Mod 与静态 Patch 工作流常见。（需标注：仅放依赖区，不计作 Limbus 专用项目。） |
 | [FMOD Studio / FMOD API](https://www.fmod.com/) | — | — | 旧 `.bank` 声音替换与 Motions 音频播放相关的上游格式和工具。（需标注：用于说明格式与依赖，不提供游戏资产再分发。） |
 | [Docker + PostgreSQL](https://www.docker.com/) | — | — | OpenLethe 自托管、数据库和测试环境的主要部署基础。（观察项：无需放主 README，只在 OpenLethe 技术栈中说明。） |
