@@ -33,9 +33,15 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [Charge Grinder](https://github.com/Walpth/Charge-Grinder) | 1 周前 | 🟢 | 支持win，linux |
 | [千星的夏夜](https://docs.qq.com/doc/DSHRjbW9qWEJDdHJZ) | — | 🟢 | 很快 |
 | [Limbonia](https://discord.com/channels/1211833402337271828/1291619274716348517) | — | 🟢 | 额外支持一些作弊功能 |
-| [Activision](https://github.com/PhaiKub/Activision) | 不可访问 | 🟢 | Charge Grinder 的硬件 HID 版本，由 ESP32-S3 模拟键盘和鼠标输入。 |
+| [Charge-Grinder-ESP32](https://github.com/PhaiKub/Charge-Grinder-ESP32) | 6 天前 | 🟢 | 原 Activision 继任项目，Charge Grinder 的硬件 HID 重写版，由 ESP32-S3/S2 模拟键盘和鼠标输入。 |
 |[LCBA](https://docs.qq.com/doc/DQnFtc2NRY0F6UEN2) | | 🟢| 过去用过，还活着 |
 | [LCBT](https://github.com/huoyuanbawan/LCBT) | 2 年前 | 🟢 | 轨道线脚本，可以参考代码 |
+| [BYBUS](https://github.com/gravere/BYBUS) | 今天 | 🟢 | 安卓端免 Root 中文启动器，内置采光/镜牢「巡航」与战斗「领航」自动化，支持竖屏分栏、多汉化源与 Mod 管理（[官网](https://bybus.org/)）。 |
+| [WorkerBee v2](https://github.com/Bonkier/workerbeev2) | 1 天前 | — | 基于 Charge-Grinder 的 Windows 衍生分支，支持镜牢、采光与定时调度，带 WebView2 界面（支持 BlueStacks）。 |
+| [AALC Android](https://github.com/DeconstructedCube/AhabAssistantLimbusCompany-Android) | 1 个月前 | — | AALC 安卓原生移植版，基于 MaaFramework 与 MaaFwApp，支持 1920×1080 后台虚拟副屏免打扰运行。 |
+| [AALC for Mac](https://github.com/Zaoziiii/AALC-for-Mac) | 1 个月前 | — | AALC 的 Apple Silicon macOS / CrossOver Steam 移植版，支持后台操作与镜牢崩溃恢复。 |
+| [MaaLCB](https://github.com/sairaisaika/MaaLCB) | 3 天前 | — | Windows 端基于 MaaFramework（MXU + Python Agent）的边狱公司自动化小助手（仅源码，素材需本地自备）。 |
+| [Mephisto](https://github.com/rodmlgkiller/mephisto) | 1 个月前 | — | 基于 Charge-Grinder 的 Windows C# 自动化脚本，支持将镜牢、采光、通行证领奖与换体串联为预设序列定时运行。 |
 
 ## 本地化
 
@@ -201,6 +207,15 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [千星的夏夜 自动化文档](https://docs.qq.com/) | — | — | 自动化相关教程或资源集合。（观察项：补完整链接、作者、更新时间和摘要后保留。） |
 | [limbus-company-auto](https://github.com/Janrilw/limbus-company-auto) | 1 年前 | — | Limbus Company 自动化脚本。（观察项：与成熟助手重叠，需证明可靠性。） |
 | [limbus-mumu-fix](https://github.com/Small-tailqwq/limbus-mumu-fix) | 7 个月前 | — | 修复或适配 MuMu 模拟器中的 Limbus 问题。（需标注：平台专项，说明适用版本和副作用。） |
+| [Limbug Clicker](https://github.com/Xie-Tiao/Limbus-Scripts) | 2 年前 | — | 早期较知名的边狱巴士挂机脚本，支持零协汉化、辅助 E.G.O、阵亡重开与桌宠模式。（已停更，仅作历史参考。） |
+| [GuiSirSquirrelAssistant](https://github.com/Kryxzort/GuiSirSquirrelAssistant) | 9 个月前 | — | SirSquirrelAssistant 的带 GUI 分支，增加经验/纽本自动化与配置界面。（已归档，仅作历史参考。） |
+| [LimbusCompanySRA](https://github.com/GALIAIS/LimbusCompanySRA) | 1 年前 | — | 基于 Python + YOLO11 + PaddleOCR 的自动化脚本，支持采光与镜像迷宫。 |
+| [AutoBus](https://github.com/DTMplz1196/AutoBus) | 8 个月前 | — | 基于 Python、OpenCV 与 Streamlit 的状态机镜牢自动化脚本。 |
+| [AALC-Meow-AI](https://github.com/Zhonz/AALC-Meow-AI) | 1 个月前 | — | 基于 AALC V1.6.2 与 MaaFwApp 移植的 Android 原生自动化助手。 |
+| [LALC-Emulator-Native](https://github.com/yyzh321/LALC-Emulator-Native) | 2 个月前 | — | 基于 LALC 任务引擎的模拟器 ADB 自动化移植版，支持采光、镜牢与队伍轮换。 |
+| [Limbus Micro Manager](https://github.com/WhyHorsey/limbus-bot) | 2 个月前 | — | 受 LALC 启发的模板驱动 Python GUI 自动化框架（需用户自行校准素材）。 |
+| [Limbus Mirror Helper](https://github.com/fufulovezero/limbus-mirror-helper) | 2 周前 | — | 轻量 Windows 镜牢自动按键小工具，前台保护并在识别到 VICTORY 时自动暂停。 |
+| [Limbus Auto Bridge](https://github.com/Chess12333/limbus-auto-bridge) | 3 周前 | — | 基于 BepInEx 内存读取 + Python 桥 + OBS 叠层的自动化实验项目（WIP，可参考内存读取部分）。 |
 
 ### 本地化与翻译
 
@@ -303,7 +318,6 @@ goat：表示这是毋庸置疑的好，在所有limbus相关内容中毋庸置�
 | [PocketLCB](https://github.com/Aydeth/PocketLCB) | 1 年前 | — | Limbus 随身资料/工具应用。（需标注：移动工具候选。） |
 | [LimbusSBC](https://github.com/DerekWWang/LimbusSBC) | 3 年前 | — | 使用单板机或硬件与 Limbus 交互的实验。（观察项：需要演示和文档。） |
 | [PM-anything-bot](https://github.com/MonoScyron/PM-anything-bot) | 8 个月前 | — | Project Moon/Limbus 资料查询或娱乐 Bot。 |
-| [LimbusCompanySRA](https://github.com/GALIAIS/LimbusCompanySRA) | 1 年前 | — | Limbus 资源/账号/统计相关应用。（观察项：名称缩写和目标不透明，补简介后再收录。） |
 | [ElderCalc](https://github.com/BaTyANl/ElderCalc) | 1 周前 | — | Limbus 数值计算工具。（观察项：与成熟工具比较后再决定。） |
 
 ### 粉丝创作与主题项目
